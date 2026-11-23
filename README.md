@@ -1,39 +1,23 @@
-## 🧑‍💻 Sobre
+# Oi, eu sou a Lia Moraes 👋
 
-Olá, sou Jorge Aluizio, fã de tecnologia, desenvolvimento de software e música.
+Desenvolvedora front-end em formação. Comecei a programar em 2026, depois de cinco anos no atendimento ao cliente, e aprendo em público: versiono tudo com Git e reviso o que a IA escreve.
 
-🎓 Bacharel em Sistemas de Informação pela Universidade Cândido Mendes, [UCAM-Campos](https://www.ucam-campos.br/).
+## 🌐 Portfólio
 
-🥇 Pós-graduado em Inteligência Artificial e Machine Learning pela [Universidade Anhanguera](https://www.anhanguera.com/).
+- No ar: https://aluiziodeveloper.github.io/portfolio-vivo/
+- Código: https://github.com/aluiziodeveloper/portfolio-vivo
 
-🥇 Pós-graduado em Engenharia DevOps pela [Faculdade Focus](https://www.faculdadefocus.com.br/).
+## 🛠️ O que eu uso
 
-🖥️ Especialista em Redes de Computadores pela [Cisco Networking Academy](https://www.netacad.com/).
+HTML · CSS · Git e GitHub · Terminal Linux
 
-📝 Educador especialista em desenvolvimento web e mobile com a stack Node.js, NestJS, React e React Native. [Confira aqui!](https://www.conexnetworks.com.br/).
+Em estudo: JavaScript · Python · Docker
 
----
+## 🌱 Agora
 
-## 🌎 Redes Sociais
+Estou publicando o meu portfólio com o GitHub Pages e preparando a versão 1.0.0.
 
-[![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/3J87BMz5fD)
-[![Blog Aluizio Developer](https://img.shields.io/badge/Site-Blog-yellow)](https://aluiziodeveloper.com.br)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jorgealuizio/)
-[![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://www.youtube.com/jorgealuizio) 
+## 📫 Contato
 
----
-
-## 📈 GitHub Status
-
-![](https://github-readme-stats.vercel.app/api?username=aluiziodeveloper&theme=radical&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=aluiziodeveloper&theme=radical&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=aluiziodeveloper&theme=radical&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
-
----
-
-## 🏆 GitHub Trophies
-
-![](https://github-profile-trophy.vercel.app/?username=aluiziodeveloper&theme=onedark&no-frame=false&no-bg=false&margin-w=4)
-
----
-
+- E-mail: lia.moraes@example.com
+- LinkedIn: https://www.linkedin.com/in/lia-moraes-portfolio-vivo
