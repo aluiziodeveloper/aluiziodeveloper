@@ -23,6 +23,13 @@ Olá, sou Jorge Aluizio, fã de tecnologia, desenvolvimento de software e músic
 
 ---
 
+## 🚀 Projetos do portfólio
+
+<!-- projetos:inicio -->
+<!-- projetos:fim -->
+
+---
+
 ## 📈 GitHub Status
 
 ![](https://github-readme-stats.vercel.app/api?username=aluiziodeveloper&theme=radical&hide_border=false&include_all_commits=false&count_private=false)<br/>
