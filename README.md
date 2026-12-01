@@ -26,6 +26,8 @@ Olá, sou Jorge Aluizio, fã de tecnologia, desenvolvimento de software e músic
 ## 🚀 Projetos do portfólio
 
 <!-- projetos:inicio -->
+- [laboratorio-git](https://github.com/aluiziodeveloper/laboratorio-git): Laboratório prático de missões sobre Git e GitHub, com cenários e verificação automática. Desenvolvido em Shell.
+- [portfolio-vivo](https://github.com/aluiziodeveloper/portfolio-vivo): Portfólio de referência do curso Git e GitHub na Era da IA, organizado em etapas de aula. Construído com JavaScript, TypeScript, HTML e CSS.
 <!-- projetos:fim -->
 
 ---
